@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="244" viewBox="0 0 900 244" role="img" aria-labelledby="title desc">
+  <title id="title">Aswin Subhash — Flutter Developer</title>
+  <desc id="desc">Mobile application developer in Dubai, UAE, shipping production Flutter apps across Android and iOS.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09090b"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="740" cy="40" r="340">
+      <stop offset="0" stop-color="#2563eb" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#5b9bff"/>
+    </pattern>
+    <radialGradient id="gridFade" gradientUnits="userSpaceOnUse" cx="748" cy="122" r="250">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.82"/>
+      <stop offset="0.72" stop-color="#fff" stop-opacity="0.58"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask" mask-type="alpha">
+      <rect x="580" y="0" width="320" height="244" fill="url(#gridFade)"/>
+    </mask>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="243" rx="16" fill="url(#background)" stroke="#27272a"/>
+  <rect x="1" y="1" width="898" height="242" rx="15.5" fill="url(#glow)"/>
+  <rect x="580" y="0" width="320" height="244" fill="url(#dotGrid)" opacity="0.14" mask="url(#gridMask)"/>
+
+  <rect x="40" y="26" width="320" height="24" rx="12" fill="#111116" stroke="#27272a"/>
+  <circle cx="54" cy="38" r="3.5" fill="#34d399">
+    <animate attributeName="opacity" values="1;0.45;1" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="66" y="42" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.1">DUBAI, UAE  ·  MOBILE &amp; AI ENGINEERING</text>
+
+  <text x="40" y="92" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">Aswin Subhash</text>
+  <text x="40" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">
+    <tspan font-weight="600" fill="#5b9bff">Flutter Developer</tspan><tspan fill="#a1a1aa">  ·  Android &amp; iOS</tspan>
+  </text>
+  <text x="40" y="142" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Shipping production Flutter apps across Android &amp; iOS</text>
+  <text x="40" y="160" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">with Clean Architecture, native media, and AI workflows.</text>
+
+  <rect x="40" y="178" width="174" height="42" rx="10" fill="#111116" stroke="#27272a"/>
+  <rect x="226" y="178" width="174" height="42" rx="10" fill="#111116" stroke="#27272a"/>
+  <rect x="412" y="178" width="188" height="42" rx="10" fill="#111116" stroke="#27272a"/>
+  <text x="54" y="196" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">3+ yrs</text>
+  <text x="54" y="211" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Production Flutter</text>
+  <text x="240" y="196" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">7+ apps</text>
+  <text x="240" y="211" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">UAE · Japan · KSA</text>
+  <text x="426" y="196" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">99%</text>
+  <text x="426" y="211" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Crash-free sessions</text>
+
+  <rect x="636" y="38" width="224" height="48" rx="10" fill="#111116" stroke="#27272a"/>
+  <rect x="646" y="48" width="3" height="28" rx="1.5" fill="#5b9bff"/>
+  <text x="660" y="59" fill="#5b9bff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.7">PRESENTATION</text>
+  <text x="660" y="76" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Flutter · BLoC · RTL/LTR</text>
+
+  <path d="M748 86v12M748 146v12" stroke="#3f3f46" stroke-width="1"/>
+  <rect x="636" y="98" width="224" height="48" rx="10" fill="#111116" stroke="#27272a"/>
+  <rect x="646" y="108" width="3" height="28" rx="1.5" fill="#38bdf8"/>
+  <text x="660" y="119" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.7">ARCHITECTURE</text>
+  <text x="660" y="136" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Clean Layers · Dio · GetIt</text>
+
+  <rect x="636" y="158" width="224" height="48" rx="10" fill="#111116" stroke="#27272a"/>
+  <rect x="646" y="168" width="3" height="28" rx="1.5" fill="#34d399"/>
+  <text x="660" y="179" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.7">NATIVE &amp; AGENTIC</text>
+  <text x="660" y="196" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">ExoPlayer · AVPlayer · Skills</text>
+</svg>
